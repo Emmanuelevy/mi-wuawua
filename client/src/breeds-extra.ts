@@ -935,7 +935,7 @@ export const EXTRA_BREEDS: Breed[] = [
     colores: ["blanco", "negro", "atigrado", "rojo", "dorado"], numColores: 3, coloresTexto: "Blanco, negro, atigrado, rojo o dorado.",
     cuidados: "Necesita unos 60 minutos de actividad y paseos al día para gastar su energía y mantenerse sano. Su pelaje corto es fácil de cuidar: un cepillado semanal basta para quitar el pelo suelto.",
     foto: img_bull_terrier,
-    credito: "Foto: Lilly M (CC BY-SA 3.0), vía Wikimedia Commons",
+    credito: "Foto: TC-TORRES (CC0), vía Wikimedia Commons",
     alias: ["terrier", "terriers", "english bull terrier"],
   },
   {
@@ -955,7 +955,7 @@ export const EXTRA_BREEDS: Breed[] = [
     colores: ["dorado", "atigrado", "negro"], numColores: 3, coloresTexto: "Leonado, atigrado o negro.",
     cuidados: "Necesita paseos y actividad todos los días para mantenerse sano y en su peso. Su pelaje corto es fácil de cuidar: un cepillado semanal basta para quitar el pelo suelto.",
     foto: img_ca_de_bou,
-    credito: "Foto: No machine-readable author provided. Michiel1972 assumed (ba (CC BY-SA 3.0), vía Wikimedia Commons",
+    credito: "Foto: Noukas Bande (CC BY-SA 4.0), vía Wikimedia Commons",
     alias: ["dogo", "mastin", "mastines", "moloso"],
   },
   {
@@ -1103,7 +1103,7 @@ export const EXTRA_BREEDS: Breed[] = [
     colores: ["gris", "cafe", "blanco"], numColores: 3, coloresTexto: "Grisáceo, café o blanco, de pelo muy corto y fino.",
     cuidados: "Necesita paseos y actividad todos los días para mantenerse sano y en su peso. Su pelaje corto es fácil de cuidar: un cepillado semanal basta para quitar el pelo suelto.",
     foto: img_chippiparai,
-    credito: "Foto: Rafeek35 (CC BY-SA 4.0), vía Wikimedia Commons",
+    credito: "Foto: Pankajakshannair Manoj (CC BY-SA 4.0), vía Wikimedia Commons",
     alias: ["sabueso", "sabuesos"],
   },
   {
@@ -1939,7 +1939,7 @@ export const EXTRA_BREEDS: Breed[] = [
     colores: ["negro", "cafe"], numColores: 2, coloresTexto: "Negro o café, con una melena abundante alrededor del cuello.",
     cuidados: "Necesita paseos y actividad todos los días para mantenerse sano y en su peso. Su pelaje doble necesita cepillado varias veces por semana, y más durante la muda, cuando suelta mucho pelo.",
     foto: img_kyi_apso_tibetano,
-    credito: "Foto: BorzayaChortaja (CC BY-SA 4.0), vía Wikimedia Commons",
+    credito: "Foto: Grand Molosse, vía web",
     alias: ["mastin", "mastines"],
   },
   {
@@ -2325,7 +2325,7 @@ export const EXTRA_BREEDS: Breed[] = [
     colores: ["blanco", "cafe"], numColores: 2, coloresTexto: "Blanco con castaño, naranja o negro, casi siempre moteado.",
     cuidados: "Necesita paseos y actividad todos los días para mantenerse sano y en su peso. Su pelaje corto es fácil de cuidar: un cepillado semanal basta para quitar el pelo suelto.",
     foto: img_pachon_navarro,
-    credito: "Foto: NOIRLab/NSF/AURA (CC BY 4.0), vía Wikimedia Commons",
+    credito: "Foto: 99bea (CC BY-SA 4.0), vía Wikimedia Commons",
     alias: ["pointer", "perdiguero"],
   },
   {
@@ -2365,7 +2365,7 @@ export const EXTRA_BREEDS: Breed[] = [
     colores: ["negro"], numColores: 1, coloresTexto: "Negro, con el pelaje largo y abundante.",
     cuidados: "Necesita paseos y actividad todos los días para mantenerse sano y en su peso. Su pelaje doble necesita cepillado varias veces por semana, y más durante la muda, cuando suelta mucho pelo.",
     foto: img_pastor_corb_rumano,
-    credito: "Foto: George Usachi (Public domain), vía Wikimedia Commons",
+    credito: "Foto: Canarian (CC BY-SA 4.0), vía Wikimedia Commons",
     alias: ["pastor", "pastores"],
   },
   {
@@ -2425,7 +2425,7 @@ export const EXTRA_BREEDS: Breed[] = [
     colores: ["negro", "blanco", "cafe"], numColores: 3, coloresTexto: "Negro con blanco, café con blanco o tricolor.",
     cuidados: "Necesita paseos y actividad todos los días para mantenerse sano y en su peso. Su pelaje doble necesita cepillado varias veces por semana, y más durante la muda, cuando suelta mucho pelo.",
     foto: img_pastor_ingles_english_shepherd,
-    credito: "Foto: Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva (CC BY-SA 4.0), vía Wikimedia Commons",
+    credito: "Foto: Perryprog (CC BY-SA 4.0), vía Wikimedia Commons",
     alias: ["pastor", "pastores"],
   },
   {
@@ -2504,7 +2504,7 @@ export const EXTRA_BREEDS: Breed[] = [
     colores: ["gris", "cafe"], numColores: 2, coloresTexto: "Color lobo: grisáceo o café, más oscuro en la cabeza.",
     cuidados: "Necesita paseos y actividad todos los días para mantenerse sano y en su peso. Su pelaje doble necesita cepillado varias veces por semana, y más durante la muda, cuando suelta mucho pelo.",
     foto: img_perro_de_castro_laboreiro,
-    credito: "Foto: Reiner Ehlers (CC BY 2.0), vía Wikimedia Commons",
+    credito: "Foto: Maria Lemos (CC BY-SA 2.0), vía Wikimedia Commons",
     alias: ["pastor", "pastores", "mastin", "mastines"],
   },
   {
